@@ -1,0 +1,8 @@
+services:
+    db:
+        image: mysql:8.4
+        environment:
+            MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+            MYSQL_DATABASE: test
+        ports:
+            - "127.0.0.1:${DB_PORT:-3306}:3306"
